@@ -12,7 +12,8 @@
 const { DatabaseSync } = require('node:sqlite');
 const path = require('path');
 
-const db = new DatabaseSync(path.join(__dirname, 'insta_clone.db'));
+const dbPath = process.env.DB_PATH || path.join(__dirname, 'insta_clone.db');
+const db = new DatabaseSync(dbPath);
 
 // Enforce foreign key constraints (off by default in SQLite).
 db.exec('PRAGMA foreign_keys = ON');

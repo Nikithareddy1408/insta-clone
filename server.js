@@ -6,6 +6,8 @@
 //      to sign up, log in, create posts, like posts, and comment.
 // Run "npm start" (after "npm install") and visit http://localhost:3001
 
+require('dotenv').config(); // Loads variables from a local .env file into process.env.
+
 const express = require('express');
 const cors = require('cors');
 const path = require('path');

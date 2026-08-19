@@ -1,2 +1,3 @@
 node_modules/
 insta_clone.db
+.env
