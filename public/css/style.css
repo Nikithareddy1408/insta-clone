@@ -1,0 +1,333 @@
+/* style.css
+   Shared styles for every page: the login screen, the feed, and the
+   profile page. Kept in one file since the app is small. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #fafafa;
+  color: #262626;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- Navbar ---------- */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-bottom: 1px solid #dbdbdb;
+  padding: 12px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar .brand {
+  font-size: 22px;
+  font-weight: 700;
+  font-family: Georgia, serif;
+}
+
+.navbar .nav-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.navbar .nav-links a,
+.navbar .nav-links button {
+  font-size: 14px;
+  font-weight: 600;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #262626;
+}
+
+/* ---------- Layout ---------- */
+
+.page-container {
+  max-width: 470px;
+  margin: 0 auto;
+  padding: 20px 12px 60px;
+}
+
+.center-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+/* ---------- Cards / Forms ---------- */
+
+.card {
+  background: #fff;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 350px;
+  text-align: center;
+}
+
+.auth-card h1 {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  margin: 0 0 20px;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea, button {
+  font-family: inherit;
+  font-size: 14px;
+}
+
+input[type="text"], input[type="password"], input[type="url"], textarea {
+  padding: 9px 8px;
+  border: 1px solid #dbdbdb;
+  border-radius: 4px;
+  background: #fafafa;
+  width: 100%;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.btn {
+  background: #0095f6;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 9px 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.btn-secondary {
+  background: #efefef;
+  color: #262626;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: #0095f6;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+
+.switch-line {
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+.error-msg {
+  color: #ed4956;
+  font-size: 13px;
+  min-height: 16px;
+}
+
+.success-msg {
+  color: #2b8a3e;
+  font-size: 13px;
+  min-height: 16px;
+}
+
+/* ---------- New post box ---------- */
+
+.new-post-card {
+  margin-bottom: 20px;
+}
+
+.new-post-card h2 {
+  font-size: 16px;
+  margin: 0 0 12px;
+}
+
+.new-post-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* ---------- Posts ---------- */
+
+.post {
+  background: #fff;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.post-image {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  background: #f0f0f0;
+  display: block;
+}
+
+.post-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 14px 4px;
+}
+
+.like-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 22px;
+  line-height: 1;
+  padding: 0;
+  color: #262626;
+}
+
+.like-btn.liked {
+  color: #ed4956;
+}
+
+.like-count {
+  padding: 2px 14px 6px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.post-caption {
+  padding: 0 14px 8px;
+  font-size: 14px;
+}
+
+.post-caption .caption-username {
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+.comments-list {
+  padding: 0 14px 6px;
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: 160px;
+  overflow-y: auto;
+}
+
+.comments-list .comment-username {
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+.no-comments {
+  color: #8e8e8e;
+  font-size: 13px;
+  padding: 0 14px 6px;
+}
+
+.comment-form {
+  display: flex;
+  border-top: 1px solid #efefef;
+  padding: 8px 10px;
+  gap: 8px;
+}
+
+.comment-form input {
+  border: none;
+  background: none;
+  flex: 1;
+}
+
+.comment-form input:focus {
+  outline: none;
+}
+
+.post-meta {
+  padding: 0 14px 12px;
+  font-size: 11px;
+  color: #8e8e8e;
+  text-transform: uppercase;
+}
+
+.empty-state {
+  text-align: center;
+  color: #8e8e8e;
+  padding: 40px 10px;
+}
+
+/* ---------- Profile ---------- */
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.profile-header .avatar {
+  width: 80px;
+  height: 80px;
+  font-size: 28px;
+}
+
+.profile-header h1 {
+  font-size: 22px;
+  font-weight: 400;
+  margin: 0 0 6px;
+}
+
+.profile-stat {
+  font-size: 14px;
+  color: #262626;
+}

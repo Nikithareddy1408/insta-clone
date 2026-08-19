@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>InstaClone - Log In</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="center-screen">
+  <div class="card auth-card">
+    <h1>InstaClone</h1>
+
+    <!-- Login form -->
+    <form id="login-form">
+      <input type="text" id="login-username" placeholder="Username" autocomplete="username" required />
+      <input type="password" id="login-password" placeholder="Password" autocomplete="current-password" required />
+      <div class="error-msg" id="login-error"></div>
+      <button type="submit" class="btn" id="login-submit">Log In</button>
+    </form>
+
+    <!-- Signup form (hidden until the user clicks "Sign up") -->
+    <form id="signup-form" style="display:none">
+      <input type="text" id="signup-username" placeholder="Username (3+ characters)" autocomplete="username" required />
+      <input type="password" id="signup-password" placeholder="Password (4+ characters)" autocomplete="new-password" required />
+      <div class="error-msg" id="signup-error"></div>
+      <button type="submit" class="btn" id="signup-submit">Sign Up</button>
+    </form>
+
+    <div class="switch-line">
+      <span id="login-mode-text">Don't have an account?
+        <button class="link-btn" id="show-signup">Sign up</button>
+      </span>
+      <span id="signup-mode-text" style="display:none">Already have an account?
+        <button class="link-btn" id="show-login">Log in</button>
+      </span>
+    </div>
+  </div>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>InstaClone - Feed</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="brand">InstaClone</div>
+  <div class="nav-links">
+    <a href="feed.html">Feed</a>
+    <a href="profile.html">Profile</a>
+    <button id="logout-btn">Log Out</button>
+  </div>
+</nav>
+
+<div class="page-container">
+
+  <div class="card new-post-card">
+    <h2>Create a new post</h2>
+    <form id="new-post-form">
+      <input type="url" id="new-post-image" placeholder="Image URL (https://...)" required />
+      <textarea id="new-post-caption" placeholder="Write a caption..."></textarea>
+      <div class="error-msg" id="new-post-error"></div>
+      <button type="submit" class="btn" id="new-post-submit">Share</button>
+    </form>
+  </div>
+
+  <div id="feed"></div>
+
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/feed.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>InstaClone - Profile</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="brand">InstaClone</div>
+  <div class="nav-links">
+    <a href="feed.html">Feed</a>
+    <a href="profile.html">Profile</a>
+    <button id="logout-btn">Log Out</button>
+  </div>
+</nav>
+
+<div class="page-container">
+  <div class="profile-header">
+    <div class="avatar" id="profile-avatar"></div>
+    <div>
+      <h1 id="profile-username"></h1>
+      <div class="profile-stat" id="profile-post-count"></div>
+    </div>
+  </div>
+
+  <div id="profile-feed"></div>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/profile.js"></script>
+</body>
+</html>
